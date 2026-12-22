@@ -1,0 +1,6 @@
+{
+  "name": "TRADORA — Educational Trading Platform",
+  "description": "TRADORA is a beginner-friendly educational trading platform designed for Malaysian university students and first-time investors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
